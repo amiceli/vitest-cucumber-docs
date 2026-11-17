@@ -20,11 +20,6 @@
     </button>
 </starlight-theme-select>
 
-{/* Inlined to avoid FOUC. Uses global scope from ThemeProvider.astro */}
-<script is:inline>
-    StarlightThemeProvider.updatePickers();
-</script>
-
 <script>
     type Theme = 'auto' | 'dark' | 'light';
 
@@ -50,7 +45,6 @@
     }
 
     function onThemeChange(theme: Theme): void {
-        StarlightThemeProvider.updatePickers(theme);
         document.documentElement.dataset.theme = getEffectiveTheme(theme);
         storeTheme(theme);
     }
