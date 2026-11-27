@@ -127,10 +127,6 @@ export default defineConfig({
                                 {
                                     label: "Generic steps",
                                     slug: "features/step-generic",
-                                    badge: {
-                                        text: "v6.4.0",
-                                        variant: "success",
-                                    },
                                 },
                             ],
                         },
@@ -168,7 +164,6 @@ export default defineConfig({
                         {
                             label: "Astro",
                             slug: "integrations/astro",
-                            badge: { text: "New", variant: "success" },
                         },
                     ],
                 },
